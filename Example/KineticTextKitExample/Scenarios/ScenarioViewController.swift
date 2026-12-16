@@ -32,7 +32,7 @@ class ScenarioViewController: UIViewController {
             stack.topAnchor.constraint(equalTo: safeArea.topAnchor, constant: 24),
             stack.leadingAnchor.constraint(equalTo: safeArea.leadingAnchor, constant: 16),
             stack.trailingAnchor.constraint(equalTo: safeArea.trailingAnchor, constant: -16),
-            stack.bottomAnchor.constraint(lessThanOrEqualTo: safeArea.bottomAnchor, constant: -24)
+            stack.bottomAnchor.constraint(lessThanOrEqualTo: safeArea.bottomAnchor, constant: -24),
         ])
     }
 
@@ -60,13 +60,13 @@ class ScenarioViewController: UIViewController {
             subview.leadingAnchor.constraint(equalTo: row.leadingAnchor),
             subview.topAnchor.constraint(equalTo: row.topAnchor),
             subview.bottomAnchor.constraint(equalTo: row.bottomAnchor),
-            subview.trailingAnchor.constraint(lessThanOrEqualTo: row.trailingAnchor)
+            subview.trailingAnchor.constraint(lessThanOrEqualTo: row.trailingAnchor),
         ]
 
         if let size {
             constraints += [
                 subview.widthAnchor.constraint(equalToConstant: size.width),
-                subview.heightAnchor.constraint(equalToConstant: size.height)
+                subview.heightAnchor.constraint(equalToConstant: size.height),
             ]
         }
 

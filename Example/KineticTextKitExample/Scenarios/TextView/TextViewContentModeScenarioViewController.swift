@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// The three content modes `KineticTextLayer` lays its path out for, one above
 /// the other. `LAUSwitch` stacks its two titles with `.topLeft` and
@@ -14,7 +14,7 @@ final class TextViewContentModeScenarioViewController: ScenarioViewController {
     private let modes: [(name: String, mode: UIView.ContentMode)] = [
         (".center", .center),
         (".topLeft", .topLeft),
-        (".bottomLeft", .bottomLeft)
+        (".bottomLeft", .bottomLeft),
     ]
 
     override func viewDidLoad() {
@@ -38,7 +38,7 @@ final class TextViewContentModeScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Content Mode") {
-    TextViewContentModeScenarioViewController()
-}
+    #Preview("Content Mode") {
+        TextViewContentModeScenarioViewController()
+    }
 #endif

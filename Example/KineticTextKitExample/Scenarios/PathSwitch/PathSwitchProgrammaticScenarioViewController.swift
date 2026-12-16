@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// `setToggle(state:animated: true)` from buttons, so any state can be morphed
 /// to any other — tapping the switch only ever steps forward.
@@ -23,16 +23,18 @@ final class PathSwitchProgrammaticScenarioViewController: ScenarioViewController
 
         add(valueLabel)
 
-        add(makeButtonRow(LAUPathSwitchToggleState.allCases.map { state in
-            makeButton(title: ".\(state)") { [weak self] in
-                self?.set(state)
-            }
-        } + [
-            makeButton(title: "Next") { [weak self] in
-                guard let self else { return }
-                self.set(self.pathSwitch.toggleState.toggle())
-            }
-        ]))
+        add(
+            makeButtonRow(
+                LAUPathSwitchToggleState.allCases.map { state in
+                    makeButton(title: ".\(state)") { [weak self] in
+                        self?.set(state)
+                    }
+                } + [
+                    makeButton(title: "Next") { [weak self] in
+                        guard let self else { return }
+                        self.set(self.pathSwitch.toggleState.toggle())
+                    }
+                ]))
 
         showValue()
     }
@@ -48,7 +50,7 @@ final class PathSwitchProgrammaticScenarioViewController: ScenarioViewController
 }
 
 #if DEBUG
-#Preview("Programmatic") {
-    PathSwitchProgrammaticScenarioViewController()
-}
+    #Preview("Programmatic") {
+        PathSwitchProgrammaticScenarioViewController()
+    }
 #endif

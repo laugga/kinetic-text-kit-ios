@@ -1,19 +1,19 @@
 import UIKit
 
 public class KineticTextKitDynamicItem: NSObject, UIDynamicItem {
-    
+
     private var layer: KineticTextLayer
-    
+
     public init(layer: KineticTextLayer) {
         self.layer = layer
         super.init()
-        self.layer.anchorPoint = CGPoint(x: 0.5, y: 0.5) // FIXME
+        self.layer.anchorPoint = CGPoint(x: 0.5, y: 0.5)  // FIXME
     }
-    
+
     public var bounds: CGRect {
         return layer.bounds
     }
-    
+
     public var center: CGPoint {
         get {
             return self.layer.position
@@ -22,7 +22,7 @@ public class KineticTextKitDynamicItem: NSObject, UIDynamicItem {
             self.layer.position = center
         }
     }
-    
+
     public var transform: CGAffineTransform {
         get {
             self.layer.affineTransform()

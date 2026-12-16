@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// The two programmatic ways in: `setOn(_:animated:)`, and `isOn` — which is the
 /// same call with `animated: false`. The buttons drive both switches at once, so
@@ -23,18 +23,19 @@ final class SwitchProgrammaticScenarioViewController: ScenarioViewController {
         addLeadingAligned(animatedSwitch)
         addLeadingAligned(immediateSwitch)
 
-        add(makeButtonRow([
-            makeButton(title: "On") { [weak self] in
-                self?.set(true)
-            },
-            makeButton(title: "Off") { [weak self] in
-                self?.set(false)
-            },
-            makeButton(title: "Flip") { [weak self] in
-                guard let self else { return }
-                self.set(!self.animatedSwitch.isOn)
-            }
-        ]))
+        add(
+            makeButtonRow([
+                makeButton(title: "On") { [weak self] in
+                    self?.set(true)
+                },
+                makeButton(title: "Off") { [weak self] in
+                    self?.set(false)
+                },
+                makeButton(title: "Flip") { [weak self] in
+                    guard let self else { return }
+                    self.set(!self.animatedSwitch.isOn)
+                },
+            ]))
     }
 
     private func set(_ isOn: Bool) {
@@ -44,7 +45,7 @@ final class SwitchProgrammaticScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Programmatic Toggle") {
-    SwitchProgrammaticScenarioViewController()
-}
+    #Preview("Programmatic Toggle") {
+        SwitchProgrammaticScenarioViewController()
+    }
 #endif

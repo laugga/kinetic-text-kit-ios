@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// `text` and `textColor`, the two plain properties of `KineticTextLayer`.
 /// Setting either one redraws the layer; neither goes through `setFont`.
@@ -16,7 +16,7 @@ final class TextViewTextAndColourScenarioViewController: ScenarioViewController 
         ("Black", .black),
         ("Red", .systemRed),
         ("Blue", .systemBlue),
-        ("Orange", .systemOrange)
+        ("Orange", .systemOrange),
     ]
 
     private lazy var colourControl = UISegmentedControl(items: colours.map(\.name))
@@ -33,11 +33,13 @@ final class TextViewTextAndColourScenarioViewController: ScenarioViewController 
 
         add(stage, height: 120)
 
-        add(makeButtonRow(["1.4", "2.8", "16", "f/22"].map { text in
-            makeButton(title: text) { [weak self] in
-                self?.stage.textView.textLayer.text = text
-            }
-        }))
+        add(
+            makeButtonRow(
+                ["1.4", "2.8", "16", "f/22"].map { text in
+                    makeButton(title: text) { [weak self] in
+                        self?.stage.textView.textLayer.text = text
+                    }
+                }))
 
         colourControl.selectedSegmentIndex = 0
         colourControl.addTarget(self, action: #selector(colourControlDidChange), for: .valueChanged)
@@ -50,7 +52,7 @@ final class TextViewTextAndColourScenarioViewController: ScenarioViewController 
 }
 
 #if DEBUG
-#Preview("Text and Colour") {
-    TextViewTextAndColourScenarioViewController()
-}
+    #Preview("Text and Colour") {
+        TextViewTextAndColourScenarioViewController()
+    }
 #endif

@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// Every `LAUPathSwitchToggleState`, one switch each, set without animation.
 ///
@@ -30,7 +30,7 @@ final class PathSwitchStatesScenarioViewController: ScenarioViewController {
                 pathSwitch.topAnchor.constraint(equalTo: row.topAnchor),
                 pathSwitch.bottomAnchor.constraint(equalTo: row.bottomAnchor),
                 pathSwitch.widthAnchor.constraint(equalToConstant: 60),
-                pathSwitch.heightAnchor.constraint(equalToConstant: 16)
+                pathSwitch.heightAnchor.constraint(equalToConstant: 16),
             ])
 
             addCaptioned(".\(state)", row)
@@ -39,7 +39,7 @@ final class PathSwitchStatesScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("States") {
-    PathSwitchStatesScenarioViewController()
-}
+    #Preview("States") {
+        PathSwitchStatesScenarioViewController()
+    }
 #endif

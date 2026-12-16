@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// An `LAUTextView` with its bounds outlined, so the reviewer can see where the
 /// text sits inside the frame it was laid out against.

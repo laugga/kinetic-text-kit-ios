@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// `LAUTextView` with the three things its `KineticTextLayer` needs before it
 /// draws anything — a text, a font and a colour — and `contentMode` left at its
@@ -28,7 +28,7 @@ final class TextViewDefaultScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Default") {
-    TextViewDefaultScenarioViewController()
-}
+    #Preview("Default") {
+        TextViewDefaultScenarioViewController()
+    }
 #endif

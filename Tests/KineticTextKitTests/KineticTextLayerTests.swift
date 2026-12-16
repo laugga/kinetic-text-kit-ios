@@ -1,4 +1,5 @@
 import XCTest
+
 @testable import KineticTextKit
 
 final class KineticTextLayerTests: XCTestCase {

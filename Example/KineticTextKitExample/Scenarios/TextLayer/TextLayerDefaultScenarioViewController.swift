@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// `KineticTextLayer` on its own: added to a plain `UIView`'s layer, with the
 /// three things it needs before it draws anything — a `text`, a `font` and a
@@ -45,7 +45,9 @@ final class TextLayerDefaultScenarioViewController: ScenarioViewController {
         textLayer.textColor = .label
         textLayer.text = "2.8"
 
-        addNote("Rotate the device: the canvas lays out again, and the layer is given the new frame and asked to lay its path out against it.")
+        addNote(
+            "Rotate the device: the canvas lays out again, and the layer is given the new frame and asked to lay its path out against it."
+        )
     }
 
     /// The two steps, both needed: the frame, because the layer does not follow
@@ -65,7 +67,7 @@ final class TextLayerDefaultScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Default") {
-    TextLayerDefaultScenarioViewController()
-}
+    #Preview("Default") {
+        TextLayerDefaultScenarioViewController()
+    }
 #endif
