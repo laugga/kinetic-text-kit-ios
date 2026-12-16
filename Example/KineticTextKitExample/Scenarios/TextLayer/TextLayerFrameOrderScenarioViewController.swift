@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// Why the frame has to come first, shown rather than described.
 ///
@@ -39,7 +39,10 @@ final class TextLayerFrameOrderScenarioViewController: ScenarioViewController {
         }
 
         add(contentFirstCanvas, height: 96)
-        add(makeValueLabel("Content first — set in viewDidLoad, while the layer's frame is still .zero. The path was laid out for a height of zero, so .center centres it on the top edge, and nothing lays it out again."))
+        add(
+            makeValueLabel(
+                "Content first — set in viewDidLoad, while the layer's frame is still .zero. The path was laid out for a height of zero, so .center centres it on the top edge, and nothing lays it out again."
+            ))
 
         outline(frameFirstCanvas, hosting: frameFirstLayer)
         frameFirstCanvas.didLayout = { [weak self] in
@@ -55,7 +58,10 @@ final class TextLayerFrameOrderScenarioViewController: ScenarioViewController {
         }
 
         add(frameFirstCanvas, height: 96)
-        add(makeValueLabel("Frame first — the content is set from the canvas's layout pass, once it has bounds and the layer has been given them. Centred, as asked for."))
+        add(
+            makeValueLabel(
+                "Frame first — the content is set from the canvas's layout pass, once it has bounds and the layer has been given them. Centred, as asked for."
+            ))
 
         configure(contentFirstLayer)
     }
@@ -90,7 +96,7 @@ final class TextLayerFrameOrderScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Frame Before Content") {
-    TextLayerFrameOrderScenarioViewController()
-}
+    #Preview("Frame Before Content") {
+        TextLayerFrameOrderScenarioViewController()
+    }
 #endif

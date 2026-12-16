@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// `Configuration.Style`: the font and colour of the title that is selected and
 /// of the one that is not. Tapping animates between the two fonts, so a wide gap
@@ -17,15 +17,18 @@ final class SwitchCustomStyleScenarioViewController: ScenarioViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        addNote("A heavier, larger enabled title and a much smaller disabled one. Tap to watch it animate between them.")
+        addNote(
+            "A heavier, larger enabled title and a much smaller disabled one. Tap to watch it animate between them.")
 
         toggleSwitch.configuration = LAUSwitch.Configuration(
             title: LAUSwitch.Configuration.Title(on: "ON", off: "OFF"),
             style: LAUSwitch.Configuration.Style(
-                enabled: LAUSwitch.Configuration.Style.TitleStyle(font: .systemFont(ofSize: 40, weight: .bold),
-                                                                   color: .systemOrange),
-                disabled: LAUSwitch.Configuration.Style.TitleStyle(font: .systemFont(ofSize: 16, weight: .light),
-                                                                    color: .systemOrange.withAlphaComponent(0.4))
+                enabled: LAUSwitch.Configuration.Style.TitleStyle(
+                    font: .systemFont(ofSize: 40, weight: .bold),
+                    color: .systemOrange),
+                disabled: LAUSwitch.Configuration.Style.TitleStyle(
+                    font: .systemFont(ofSize: 16, weight: .light),
+                    color: .systemOrange.withAlphaComponent(0.4))
             )
         )
         addLeadingAligned(toggleSwitch)
@@ -33,7 +36,7 @@ final class SwitchCustomStyleScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Custom Style") {
-    SwitchCustomStyleScenarioViewController()
-}
+    #Preview("Custom Style") {
+        SwitchCustomStyleScenarioViewController()
+    }
 #endif

@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// `LAUPathSwitch` as it comes: no tint set, so its path is drawn in a shape
 /// layer's default black. It has no intrinsic size, so it is given the 60 × 16
@@ -23,7 +23,7 @@ final class PathSwitchDefaultScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Default") {
-    PathSwitchDefaultScenarioViewController()
-}
+    #Preview("Default") {
+        PathSwitchDefaultScenarioViewController()
+    }
 #endif

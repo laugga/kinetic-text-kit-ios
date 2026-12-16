@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// `setFont(_:animated:)` on the bare layer — the morph belongs to
 /// `KineticTextLayer` itself, not to any of the views built on it.
@@ -21,7 +21,7 @@ final class TextLayerFontAnimationScenarioViewController: ScenarioViewController
     private let weights: [(name: String, weight: UIFont.Weight)] = [
         ("Ultralight", .ultraLight),
         ("Regular", .regular),
-        ("Bold", .bold)
+        ("Bold", .bold),
     ]
 
     private lazy var weightControl = UISegmentedControl(items: weights.map(\.name))
@@ -31,7 +31,9 @@ final class TextLayerFontAnimationScenarioViewController: ScenarioViewController
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        addNote("Pick a weight to call setFont(_:animated:). The layer keeps the frame it was given — it does not grow to fit a heavier font, and nothing here resizes it.")
+        addNote(
+            "Pick a weight to call setFont(_:animated:). The layer keeps the frame it was given — it does not grow to fit a heavier font, and nothing here resizes it."
+        )
 
         canvas.layer.borderWidth = 1
         canvas.layer.borderColor = UIColor.separator.cgColor
@@ -81,8 +83,9 @@ final class TextLayerFontAnimationScenarioViewController: ScenarioViewController
     }
 
     private var font: UIFont {
-        return .systemFont(ofSize: 56,
-                           weight: weights[weightControl.selectedSegmentIndex].weight)
+        return .systemFont(
+            ofSize: 56,
+            weight: weights[weightControl.selectedSegmentIndex].weight)
     }
 
     @objc private func weightControlDidChange() {
@@ -91,7 +94,7 @@ final class TextLayerFontAnimationScenarioViewController: ScenarioViewController
 }
 
 #if DEBUG
-#Preview("Font Animation") {
-    TextLayerFontAnimationScenarioViewController()
-}
+    #Preview("Font Animation") {
+        TextLayerFontAnimationScenarioViewController()
+    }
 #endif

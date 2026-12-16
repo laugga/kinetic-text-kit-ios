@@ -3,11 +3,11 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
-/// `tintColor`, which is what fills the path. White on black is how the
-/// playground has always shown it; the blue one is on the plain background.
+/// `tintColor`, which is what fills the path: white on black, and blue on the
+/// plain background.
 final class PathSwitchTintScenarioViewController: ScenarioViewController {
 
     override func viewDidLoad() {
@@ -35,7 +35,7 @@ final class PathSwitchTintScenarioViewController: ScenarioViewController {
             pathSwitch.topAnchor.constraint(equalTo: row.topAnchor),
             pathSwitch.bottomAnchor.constraint(equalTo: row.bottomAnchor),
             pathSwitch.widthAnchor.constraint(equalToConstant: 60),
-            pathSwitch.heightAnchor.constraint(equalToConstant: 16)
+            pathSwitch.heightAnchor.constraint(equalToConstant: 16),
         ])
 
         return row
@@ -43,7 +43,7 @@ final class PathSwitchTintScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Tint Colour") {
-    PathSwitchTintScenarioViewController()
-}
+    #Preview("Tint Colour") {
+        PathSwitchTintScenarioViewController()
+    }
 #endif

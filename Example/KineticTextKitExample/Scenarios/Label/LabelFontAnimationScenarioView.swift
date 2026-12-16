@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import SwiftUI
 import KineticTextKit
+import SwiftUI
 
 /// `LAULabel.setFont(font:animated:)`, the animated font change from SwiftUI.
 ///
@@ -20,14 +20,16 @@ struct LabelFontAnimationScenarioView: View {
     private let weights: [(name: String, weight: UIFont.Weight)] = [
         ("Ultralight", .ultraLight),
         ("Regular", .regular),
-        ("Bold", .bold)
+        ("Bold", .bold),
     ]
 
     var body: some View {
         VStack(alignment: .leading, spacing: 24) {
-            Text("Each button calls setFont(font:animated: true) on the label. The text sits on the frame's top edge: LAULabel never sizes its text layer.")
-                .font(.footnote)
-                .foregroundStyle(.secondary)
+            Text(
+                "Each button calls setFont(font:animated: true) on the label. The text sits on the frame's top edge: LAULabel never sizes its text layer."
+            )
+            .font(.footnote)
+            .foregroundStyle(.secondary)
 
             label
                 .frame(height: 120)
@@ -52,7 +54,7 @@ struct LabelFontAnimationScenarioView: View {
 }
 
 #if DEBUG
-#Preview("Font Animation") {
-    LabelFontAnimationScenarioView()
-}
+    #Preview("Font Animation") {
+        LabelFontAnimationScenarioView()
+    }
 #endif

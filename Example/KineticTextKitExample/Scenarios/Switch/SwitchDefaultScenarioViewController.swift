@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// `LAUSwitch` as it comes, with nothing configured: the default titles, OFF
 /// over ON, and the default style. The label underneath is fed by `.valueChanged`, so it
@@ -38,7 +38,7 @@ final class SwitchDefaultScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Default") {
-    SwitchDefaultScenarioViewController()
-}
+    #Preview("Default") {
+        SwitchDefaultScenarioViewController()
+    }
 #endif

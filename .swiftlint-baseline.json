@@ -1,0 +1,167 @@
+[
+  {
+    "text" : "        let runs = (CTLineGetGlyphRuns(line) as [AnyObject]) as! [CTRun]",
+    "violation" : {
+      "location" : {
+        "character" : 62,
+        "file" : "Sources\/KineticTextKit\/KineticTextLayer.swift",
+        "line" : 103
+      },
+      "reason" : "Force casts should be avoided",
+      "ruleDescription" : "Force casts should be avoided",
+      "ruleIdentifier" : "force_cast",
+      "ruleName" : "Force Cast",
+      "severity" : "error"
+    }
+  },
+  {
+    "text" : "            let font = attributes[kCTFontAttributeName as String] as! CTFont",
+    "violation" : {
+      "location" : {
+        "character" : 67,
+        "file" : "Sources\/KineticTextKit\/KineticTextLayer.swift",
+        "line" : 108
+      },
+      "reason" : "Force casts should be avoided",
+      "ruleDescription" : "Force casts should be avoided",
+      "ruleIdentifier" : "force_cast",
+      "ruleName" : "Force Cast",
+      "severity" : "error"
+    }
+  },
+  {
+    "text" : "public enum LAUPathSwitchToggleState: Int, CaseIterable {",
+    "violation" : {
+      "location" : {
+        "character" : 8,
+        "file" : "Sources\/KineticTextKit\/LAUPathSwitch.swift",
+        "line" : 3
+      },
+      "reason" : "Enum body should span 200 lines or less excluding comments and whitespace: currently spans 754 lines",
+      "ruleDescription" : "Type bodies should not span too many lines",
+      "ruleIdentifier" : "type_body_length",
+      "ruleName" : "Type Body Length",
+      "severity" : "error"
+    }
+  },
+  {
+    "text" : "        return .init(rawValue: newRawValue)!",
+    "violation" : {
+      "location" : {
+        "character" : 44,
+        "file" : "Sources\/KineticTextKit\/LAUPathSwitch.swift",
+        "line" : 20
+      },
+      "reason" : "Force unwrapping should be avoided",
+      "ruleDescription" : "Force unwrapping should be avoided",
+      "ruleIdentifier" : "force_unwrapping",
+      "ruleName" : "Force Unwrapping",
+      "severity" : "warning"
+    }
+  },
+  {
+    "text" : "    private func makeNonePath() -> CGPath {",
+    "violation" : {
+      "location" : {
+        "character" : 13,
+        "file" : "Sources\/KineticTextKit\/LAUPathSwitch.swift",
+        "line" : 23
+      },
+      "reason" : "Function body should span 50 lines or less excluding comments and whitespace: currently spans 244 lines",
+      "ruleDescription" : "Function bodies should not span too many lines",
+      "ruleIdentifier" : "function_body_length",
+      "ruleName" : "Function Body Length",
+      "severity" : "error"
+    }
+  },
+  {
+    "text" : "    private func makeYesPath() -> CGPath {",
+    "violation" : {
+      "location" : {
+        "character" : 13,
+        "file" : "Sources\/KineticTextKit\/LAUPathSwitch.swift",
+        "line" : 274
+      },
+      "reason" : "Function body should span 50 lines or less excluding comments and whitespace: currently spans 244 lines",
+      "ruleDescription" : "Function bodies should not span too many lines",
+      "ruleIdentifier" : "function_body_length",
+      "ruleName" : "Function Body Length",
+      "severity" : "error"
+    }
+  },
+  {
+    "text" : "    func makeNoPath() -> CGPath {",
+    "violation" : {
+      "location" : {
+        "character" : 5,
+        "file" : "Sources\/KineticTextKit\/LAUPathSwitch.swift",
+        "line" : 525
+      },
+      "reason" : "Function body should span 50 lines or less excluding comments and whitespace: currently spans 244 lines",
+      "ruleDescription" : "Function bodies should not span too many lines",
+      "ruleIdentifier" : "function_body_length",
+      "ruleName" : "Function Body Length",
+      "severity" : "error"
+    }
+  },
+  {
+    "text" : "}",
+    "violation" : {
+      "location" : {
+        "character" : 1,
+        "file" : "Sources\/KineticTextKit\/LAUPathSwitch.swift",
+        "line" : 835
+      },
+      "reason" : "File should contain 300 lines or less excluding comments and whitespaces: currently contains 804",
+      "ruleDescription" : "Files should not span too many lines.",
+      "ruleIdentifier" : "file_length",
+      "ruleName" : "File Length",
+      "severity" : "error"
+    }
+  },
+  {
+    "text" : "        public struct Title {",
+    "violation" : {
+      "location" : {
+        "character" : 16,
+        "file" : "Sources\/KineticTextKit\/LAUSwitch.swift",
+        "line" : 68
+      },
+      "reason" : "Types should be nested at most 1 level deep",
+      "ruleDescription" : "Types should be nested at most 1 level deep, and functions should be nested at most 2 levels deep.",
+      "ruleIdentifier" : "nesting",
+      "ruleName" : "Nesting",
+      "severity" : "warning"
+    }
+  },
+  {
+    "text" : "        public struct Style {",
+    "violation" : {
+      "location" : {
+        "character" : 16,
+        "file" : "Sources\/KineticTextKit\/LAUSwitch.swift",
+        "line" : 80
+      },
+      "reason" : "Types should be nested at most 1 level deep",
+      "ruleDescription" : "Types should be nested at most 1 level deep, and functions should be nested at most 2 levels deep.",
+      "ruleIdentifier" : "nesting",
+      "ruleName" : "Nesting",
+      "severity" : "warning"
+    }
+  },
+  {
+    "text" : "            public struct TitleStyle {",
+    "violation" : {
+      "location" : {
+        "character" : 20,
+        "file" : "Sources\/KineticTextKit\/LAUSwitch.swift",
+        "line" : 91
+      },
+      "reason" : "Types should be nested at most 1 level deep",
+      "ruleDescription" : "Types should be nested at most 1 level deep, and functions should be nested at most 2 levels deep.",
+      "ruleIdentifier" : "nesting",
+      "ruleName" : "Nesting",
+      "severity" : "warning"
+    }
+  }
+]

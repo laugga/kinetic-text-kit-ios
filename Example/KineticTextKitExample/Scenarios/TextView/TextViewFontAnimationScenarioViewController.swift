@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// The kinetic part of KineticTextKit: `setFont(_:animated:)`, which morphs the
 /// text's path from the old font to the new one. The weight and the size are
@@ -16,7 +16,7 @@ final class TextViewFontAnimationScenarioViewController: ScenarioViewController 
     private let weights: [(name: String, weight: UIFont.Weight)] = [
         ("Ultralight", .ultraLight),
         ("Regular", .regular),
-        ("Bold", .bold)
+        ("Bold", .bold),
     ]
 
     private lazy var weightControl = UISegmentedControl(items: weights.map(\.name))
@@ -28,7 +28,9 @@ final class TextViewFontAnimationScenarioViewController: ScenarioViewController 
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        addNote("Change the weight or the size. Each change calls setFont(_:animated:), with animated taken from the switch.")
+        addNote(
+            "Change the weight or the size. Each change calls setFont(_:animated:), with animated taken from the switch."
+        )
 
         weightControl.selectedSegmentIndex = 1
         weightControl.addTarget(self, action: #selector(fontControlDidChange), for: .valueChanged)
@@ -57,8 +59,9 @@ final class TextViewFontAnimationScenarioViewController: ScenarioViewController 
     }
 
     private var font: UIFont {
-        return .systemFont(ofSize: CGFloat(sizeSlider.value),
-                           weight: weights[weightControl.selectedSegmentIndex].weight)
+        return .systemFont(
+            ofSize: CGFloat(sizeSlider.value),
+            weight: weights[weightControl.selectedSegmentIndex].weight)
     }
 
     @objc private func fontControlDidChange() {
@@ -67,7 +70,7 @@ final class TextViewFontAnimationScenarioViewController: ScenarioViewController 
 }
 
 #if DEBUG
-#Preview("Font Animation") {
-    TextViewFontAnimationScenarioViewController()
-}
+    #Preview("Font Animation") {
+        TextViewFontAnimationScenarioViewController()
+    }
 #endif

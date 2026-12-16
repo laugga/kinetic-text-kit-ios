@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// The switch set on before it is ever shown, the way a remembered choice is
 /// restored. It should open with ON in the enabled style — the other way up
@@ -39,7 +39,7 @@ final class SwitchInitiallyOnScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Initially On") {
-    SwitchInitiallyOnScenarioViewController()
-}
+    #Preview("Initially On") {
+        SwitchInitiallyOnScenarioViewController()
+    }
 #endif

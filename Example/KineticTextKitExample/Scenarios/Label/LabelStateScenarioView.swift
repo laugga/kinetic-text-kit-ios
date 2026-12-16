@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import SwiftUI
 import KineticTextKit
+import SwiftUI
 
 /// `LAULabel` driven by SwiftUI state, which is how a SwiftUI consumer changes
 /// it: every change builds the label again with new values, and SwiftUI hands
@@ -22,21 +22,25 @@ struct LabelStateScenarioView: View {
     private let colours: [(name: String, colour: Color)] = [
         ("Black", .black),
         ("Red", .red),
-        ("Blue", .blue)
+        ("Blue", .blue),
     ]
 
     var body: some View {
         VStack(alignment: .leading, spacing: 24) {
-            Text("Text, weight and colour are @State; the label is rebuilt from them on every change. The text sits on the frame's top edge: LAULabel never sizes its text layer.")
-                .font(.footnote)
-                .foregroundStyle(.secondary)
+            Text(
+                "Text, weight and colour are @State; the label is rebuilt from them on every change. The text sits on the frame's top edge: LAULabel never sizes its text layer."
+            )
+            .font(.footnote)
+            .foregroundStyle(.secondary)
 
-            LAULabel(text: text,
-                     font: .systemFont(ofSize: 48, weight: isBold ? .bold : .regular),
-                     textColor: colours.first { $0.name == colourName }?.colour ?? .black)
-                .frame(height: 120)
-                .border(Color(uiColor: .separator))
-                .padding(.top, 32)
+            LAULabel(
+                text: text,
+                font: .systemFont(ofSize: 48, weight: isBold ? .bold : .regular),
+                textColor: colours.first { $0.name == colourName }?.colour ?? .black
+            )
+            .frame(height: 120)
+            .border(Color(uiColor: .separator))
+            .padding(.top, 32)
 
             Picker("Text", selection: $text) {
                 ForEach(texts, id: \.self) { Text($0) }
@@ -58,7 +62,7 @@ struct LabelStateScenarioView: View {
 }
 
 #if DEBUG
-#Preview("State Updates") {
-    LabelStateScenarioView()
-}
+    #Preview("State Updates") {
+        LabelStateScenarioView()
+    }
 #endif

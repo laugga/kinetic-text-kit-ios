@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// `KineticTextKitDynamicItem`, which puts a `KineticTextLayer` under UIKit
 /// Dynamics. Two layers are tied together by a springy attachment; Push gives
@@ -36,14 +36,15 @@ final class DynamicsAttachmentScenarioViewController: ScenarioViewController {
         configure(layerA, text: "A")
         configure(layerB, text: "B")
 
-        add(makeButtonRow([
-            makeButton(title: "Push") { [weak self] in
-                self?.push()
-            },
-            makeButton(title: "Reset") { [weak self] in
-                self?.reset()
-            }
-        ]))
+        add(
+            makeButtonRow([
+                makeButton(title: "Push") { [weak self] in
+                    self?.push()
+                },
+                makeButton(title: "Reset") { [weak self] in
+                    self?.reset()
+                },
+            ]))
 
         reset()
     }
@@ -61,10 +62,11 @@ final class DynamicsAttachmentScenarioViewController: ScenarioViewController {
 
         let animator = UIDynamicAnimator(referenceView: stage)
 
-        let attachment = UIAttachmentBehavior.limitAttachment(with: itemA,
-                                                              offsetFromCenter: UIOffset(horizontal: 0.1, vertical: 0.1),
-                                                              attachedTo: itemB,
-                                                              offsetFromCenter: .zero)
+        let attachment = UIAttachmentBehavior.limitAttachment(
+            with: itemA,
+            offsetFromCenter: UIOffset(horizontal: 0.1, vertical: 0.1),
+            attachedTo: itemB,
+            offsetFromCenter: .zero)
         attachment.frequency = 2.0
         attachment.damping = 0.1
         attachment.length = 50
@@ -94,7 +96,7 @@ final class DynamicsAttachmentScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Attachment and Push") {
-    DynamicsAttachmentScenarioViewController()
-}
+    #Preview("Attachment and Push") {
+        DynamicsAttachmentScenarioViewController()
+    }
 #endif

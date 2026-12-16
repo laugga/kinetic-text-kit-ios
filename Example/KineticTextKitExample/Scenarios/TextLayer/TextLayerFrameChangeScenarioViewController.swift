@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import UIKit
 import KineticTextKit
+import UIKit
 
 /// The other half of the frame contract: what a consumer has to do when the
 /// frame changes after the content was set.
@@ -31,7 +31,7 @@ final class TextLayerFrameChangeScenarioViewController: ScenarioViewController {
     private let modes: [(name: String, mode: UIView.ContentMode)] = [
         (".center", .center),
         (".topLeft", .topLeft),
-        (".bottomLeft", .bottomLeft)
+        (".bottomLeft", .bottomLeft),
     ]
 
     private lazy var modeControl = UISegmentedControl(items: modes.map(\.name))
@@ -39,7 +39,9 @@ final class TextLayerFrameChangeScenarioViewController: ScenarioViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        addNote("Drag the slider to resize the canvas. With the switch off the layer is moved but the text is not laid out again, so it keeps the position it had at the old height.")
+        addNote(
+            "Drag the slider to resize the canvas. With the switch off the layer is moved but the text is not laid out again, so it keeps the position it had at the old height."
+        )
 
         canvas.layer.borderWidth = 1
         canvas.layer.borderColor = UIColor.separator.cgColor
@@ -125,7 +127,7 @@ final class TextLayerFrameChangeScenarioViewController: ScenarioViewController {
 }
 
 #if DEBUG
-#Preview("Frame Changes") {
-    TextLayerFrameChangeScenarioViewController()
-}
+    #Preview("Frame Changes") {
+        TextLayerFrameChangeScenarioViewController()
+    }
 #endif

@@ -3,8 +3,8 @@
 //  KineticTextKit
 //
 
-import SwiftUI
 import KineticTextKit
+import SwiftUI
 
 /// `LAULabel` as it comes: the SwiftUI wrapper, given a text, a font and a
 /// colour, and a frame to sit in. The border is the frame SwiftUI gave it.
@@ -18,9 +18,11 @@ struct LabelDefaultScenarioView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 24) {
-            Text("LAULabel(text:font:textColor:) in a 120 pt high frame, outlined. The text sits on the frame's top edge: LAULabel never sizes its text layer.")
-                .font(.footnote)
-                .foregroundStyle(.secondary)
+            Text(
+                "LAULabel(text:font:textColor:) in a 120 pt high frame, outlined. The text sits on the frame's top edge: LAULabel never sizes its text layer."
+            )
+            .font(.footnote)
+            .foregroundStyle(.secondary)
 
             LAULabel(text: "2.8", font: .systemFont(ofSize: 48, weight: .semibold), textColor: .primary)
                 .frame(height: 120)
@@ -35,7 +37,7 @@ struct LabelDefaultScenarioView: View {
 }
 
 #if DEBUG
-#Preview("Default") {
-    LabelDefaultScenarioView()
-}
+    #Preview("Default") {
+        LabelDefaultScenarioView()
+    }
 #endif
