@@ -135,8 +135,9 @@ public class KineticTextLayer: CAShapeLayer {
     private func contentModeTransform(textPath: CGPath) -> CGAffineTransform {
         switch contentMode {
         case .center:
+            // FIXME will not work if frame is not set
             return .init(
-                translationX: 0, y: textPath.boundingBox.height + (frame.size.height - textPath.boundingBox.height) / 2)  // FIXME will not work if frame is not set
+                translationX: 0, y: textPath.boundingBox.height + (frame.size.height - textPath.boundingBox.height) / 2)
         case .topLeft:
             return .init(translationX: 0, y: textPath.boundingBox.height)
         case .bottomLeft:

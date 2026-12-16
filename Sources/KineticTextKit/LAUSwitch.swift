@@ -212,7 +212,8 @@ import UIKit
         if let touch = touch, bounds.contains(touch.location(in: self)) {
             // sendActions(for: .touchUpInside)
             setOn(!isOn, animated: true)
-            HapticFeedbackPlayer.shared.play(style: .light)  // TODO check impact on thread and ui change for perceived response
+            // TODO check impact on thread and ui change for perceived response
+            HapticFeedbackPlayer.shared.play(style: .light)
         } else {
             // sendActions(for: .touchUpOutside)
         }
