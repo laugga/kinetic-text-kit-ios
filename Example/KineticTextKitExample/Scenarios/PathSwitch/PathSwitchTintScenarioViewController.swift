@@ -6,8 +6,8 @@
 import KineticTextKit
 import UIKit
 
-/// `tintColor`, which is what fills the path. White on black is how the
-/// playground has always shown it; the blue one is on the plain background.
+/// `tintColor`, which is what fills the path: white on black, and blue on the
+/// plain background.
 final class PathSwitchTintScenarioViewController: ScenarioViewController {
 
     override func viewDidLoad() {
